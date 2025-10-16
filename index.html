@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Informaticienne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#accueil" class="nav-link active" onclick="showSection('accueil')">Accueil</a></li>
+            <li><a href="#apropos" class="nav-link" onclick="showSection('apropos')">À propos</a></li>
+            <li><a href="#projets" class="nav-link" onclick="showSection('projets')">Projets</a></li>
+            <li><a href="#designs" class="nav-link" onclick="showSection('designs')">Designs</a></li>
+            <li><a href="#contact" class="nav-link" onclick="showSection('contact')">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- Section Accueil -->
+        <section id="accueil" class="active">
+            <div class="hero">
+                <!-- MODIFICATION : Remplacement de l'emoji par votre image -->
+                <div class="profile-img">
+                    <img src="images/profil1.jpeg" alt="Photo de profil de Marie Huguette">
+                </div>
+                <h1>Bienvenue sur mon Portfolio</h1>
+                <p>Informaticienne passionnée | Développeuse | Designer</p>
+                <p style="margin-top: 1rem;">Je crée des solutions digitales innovantes et des designs captivants</p>
+                <div class="cta-buttons">
+                    <a href="#projets" class="btn btn-primary" onclick="showSection('projets')">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary" onclick="showSection('contact')">Me contacter</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section À propos (inchangée) -->
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <p>Passionnée par l'informatique depuis mon plus jeune âge, j'ai transformé cette passion en carrière. Avec plusieurs années d'expérience dans le développement et le design, je m'efforce de créer des solutions numériques élégantes et fonctionnelles.</p>
+            
+            <div class="about-content">
+                <div>
+                    <h3>Mon parcours</h3>
+                    <p>Diplômée en informatique, j'ai acquis une solide expérience dans le développement web et mobile. Mon approche combine expertise technique et sensibilité artistique pour créer des produits qui répondent aux besoins des utilisateurs.</p>
+                    
+                    <h3>Mes valeurs</h3>
+                    <ul style="list-style-position: inside; margin-top: 0.5rem;">
+                        <li>Excellence technique</li>
+                        <li>Créativité et innovation</li>
+                        <li>Apprentissage continu</li>
+                        <li>Collaboration et partage</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3>Compétences techniques</h3>
+                    <ul class="skills-list">
+                        <li>HTML5 / CSS3 / JavaScript</li>
+                        <li>React / Vue.js</li>
+                        <li>Python / Java</li>
+                        <li>SQL / MongoDB</li>
+                        <li>Git / GitHub</li>
+                        <li>UI/UX Design</li>
+                        <li>Figma / Adobe XD</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Projets (inchangée) -->
+        <section id="projets">
+             <h2>Mes Projets</h2>
+            <p>Découvrez une sélection de mes réalisations les plus récentes</p>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Application E-commerce</h3>
+                    <p>Plateforme de vente en ligne complète avec système de paiement intégré, gestion des stocks et interface d'administration.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">Node.js</span>
+                        <span class="tag">MongoDB</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Portfolio Photographe</h3>
+                    <p>Site vitrine élégant pour un photographe professionnel avec galerie interactive et système de réservation en ligne.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML/CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">PHP</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>App Mobile Fitness</h3>
+                    <p>Application de suivi d'entraînement avec plans personnalisés, suivi des progrès et communauté intégrée.</p>
+                    <div class="project-tags">
+                        <span class="tag">React Native</span>
+                        <span class="tag">Firebase</span>
+                        <span class="tag">API REST</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Dashboard Analytics</h3>
+                    <p>Tableau de bord interactif pour visualiser des données en temps réel avec graphiques et statistiques avancées.</p>
+                    <div class="project-tags">
+                        <span class="tag">Vue.js</span>
+                        <span class="tag">D3.js</span>
+                        <span class="tag">Python</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Plateforme E-learning</h3>
+                    <p>Système de gestion d'apprentissage avec cours vidéo, quiz interactifs et suivi de progression.</p>
+                    <div class="project-tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">AWS</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Chat Bot IA</h3>
+                    <p>Assistant virtuel intelligent pour service client avec traitement du langage naturel et apprentissage automatique.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">TensorFlow</span>
+                        <span class="tag">NLP</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Designs -->
+        <section id="designs">
+            <h2>Mes Designs</h2>
+            <p>Explorez mes créations visuelles et interfaces utilisateur</p>
+            
+            <div class="designs-gallery">
+                <!-- MODIFICATION : Remplacement des textes par vos images -->
+                <div class="design-item">
+                    <img src="images/design1.jpg" alt="Logo Design">
+                </div>
+                <div class="design-item">
+                    <img src="images/design2.jpg" alt="UI Mobile">
+                </div>
+                <div class="design-item">
+                    <img src="images/design3.jpg" alt="Web Design">
+                </div>
+                <div class="design-item">
+                    <img src="images/design4.jpg" alt="Branding">
+                </div>
+                <div class="design-item">
+                    <img src="images/design5.jpg" alt="Illustrations">
+                </div>
+                <div class="design-item">
+                    <img src="images/design6.jpg" alt="Icônes">
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Contact -->
+        <section id="contact">
+            <h2>Contactez-moi</h2>
+            <p style="text-align: center;">N'hésitez pas à me contacter pour discuter de vos projets</p>
+            
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="sujet">Sujet</label>
+                    <input type="text" id="sujet" name="sujet" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Envoyer le message</button>
+            </form>
+
+            <div class="social-links">
+                <!-- MODIFICATION : Liens mis à jour et fonctionnels -->
+                <a href="https://www.linkedin.com/in/marie-huguette-gode-43531021a/" target="_blank" title="LinkedIn">in</a>
+                <a href="https://www.facebook.com/mariehuguette.gode/" target="_blank" title="Facebook">fb</a>
+                <a href="https://wa.me/33779357793" target="_blank" title="WhatsApp">wa</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 - Portfolio Professionnel | Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
